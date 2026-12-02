@@ -1,4 +1,4 @@
-<img width="772" height="692" alt="EXPER 8" src="https://github.com/user-attachments/assets/96023a8b-82a3-4ec3-9db2-b3ce5f1e252a" /># Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
+
 
 ## AIM
 To create the given 2D engineering sketch with the specified dimensions and prepare the
